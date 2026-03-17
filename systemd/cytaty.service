@@ -1,0 +1,9 @@
+[Unit]
+Description=Aktualizacja tapety z cytatem
+
+[Service]
+Type=oneshot
+ExecStart=/home/deck/bin/cytaty_tapeta.sh
+
+[Install]
+WantedBy=default.target
